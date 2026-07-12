@@ -45,6 +45,12 @@ Cleaning steps performed:
 
 ---
 
+## 📷 Dashboard Preview
+
+![Dashboard](Website Traffic Dashboard.png)!
+
+---
+
 ## 📊 Dashboard Features
 
 ### KPI Cards
@@ -66,12 +72,6 @@ Cleaning steps performed:
 - Visitor Type Distribution
 - Revenue by Landing Page
 - Top Landing Pages
-
----
-
-## 📷 Dashboard Preview
-
-![Dashboard](Website Traffic Dashboard.png)
 
 ---
 
@@ -159,8 +159,8 @@ Allocate more budget to high-performing traffic channels and reduce spending on 
 
 Website Traffic Dashboard.pbix
 📓 Website_Traffic_Analysis.ipynb
-📁 Cleaned dataset (Website_Traffic_Cleaned.xlsx)
-🖼️ Dashboard screenshot (dashboard.png)
+📁 Cleaned dataset 
+🖼️ Dashboard screenshot 
 📄 README.md
 ---
 
